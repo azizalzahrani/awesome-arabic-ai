@@ -125,6 +125,7 @@
 |------|--------|--------|--------|
 | **Farasapy** | Tokenization & Segmentation | [github.com/MagedSaeed/farasapy](https://github.com/MagedSaeed/farasapy) | واجهة Python لخدمة Farasa تدعم التقسيم والتجزئة النصية للعربية |
 | **ArabicSpellChecker** | التحقق الإملائي | [github.com/qcri/ArabicSpellChecker](https://github.com/qcri/ArabicSpellChecker) | أداة للتحقق من الأخطاء الإملائية في النصوص العربية |
+| **HumanPen** | إعادة كتابة المستندات (DOCX/PPTX) | [humanpen.net](https://humanpen.net) | إعادة كتابة Word/PowerPoint في المكان مع دعم العربية والحفاظ على التنسيق؛ Skill/MCP مفتوحان |
 
 ---
 
